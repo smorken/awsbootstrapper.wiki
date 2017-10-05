@@ -13,8 +13,7 @@ In windows setting the environment variables “AWS_ACCESS_KEY_ID” and “AWS_
 
 
 ## Manifest file path
-The manifest file describes the instance commands to run and S3 documents
-manifest file documentation
+The manifest file describes the instance commands to run and S3 documents.  The path to this file is one of 2 arguments to the scripts in awsbootstrapper. [documentation](https://github.com/smorken/awsbootstrapper/wiki/Manifest-File)
 
 ## Instance Config file path
 The instance config file contains boto3 configuration for launching instances via the boto3 [create_instances](http://boto3.readthedocs.io/en/latest/reference/services/ec2.html#EC2.ServiceResource.create_instances) command

@@ -15,3 +15,4 @@ The InstanceJobs section enumerates the AWS instances to use for the application
 * Id: a unique numeric id for the instance
 * RequiredS3Data: The names of the documents required for the instance, refers to the S3 section of the manifest file.  Depending on the “Direction” field of the referenced document, the instance will either download the file from S3 or upload it to S3 before the instance shuts down.
 * Commands: contains the list of instance specific sequential commands to issue to the instance via the python subprocess method
+

@@ -9,5 +9,11 @@ Links:
 When running this script locally it derives AWS permissions from your AWS access key http://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html 
 In windows setting the environment variables “AWS_ACCESS_KEY_ID” and “AWS_SECRET_ACCESS_KEY” with the values for your AWS access key will allow boto3 to interact with AWS using your credentials.
 
-Manifest file
-The manifest file describes the instance commands and S3 documents.  It consists of the S3 Section and the InstanceJobs sections. 
+The scripts require 2 arguments
+
+Manifest file path
+The manifest file describes the instance commands to run and S3 documents
+manifest file documentation
+
+Instance Config file path
+The instance config file contains boto3 configuration for launching instances via the boto3 [create_instances](http://boto3.readthedocs.io/en/latest/reference/services/ec2.html#EC2.ServiceResource.create_instances)command

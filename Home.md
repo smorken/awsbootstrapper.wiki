@@ -2,6 +2,7 @@ AWSBootStrapper is a python script for automating EC2 and S3 computation tasks. 
 
 Links:
  [boto3 on pypi ](https://pypi.python.org/pypi/boto3)
+
  [boto3 documentation](https://boto3.readthedocs.io/en/latest/) 
 
 When running this script locally it derives AWS permissions from your AWS access key http://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html 

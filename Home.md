@@ -7,6 +7,7 @@ Links:
  [boto3 documentation](https://boto3.readthedocs.io/en/latest/) 
 
 When running this script locally it derives AWS permissions from your AWS [access key](http://docs.aws.amazon.com/general/latest/gr/managing-aws-access-keys.html )
+
 In windows setting the environment variables “AWS_ACCESS_KEY_ID” and “AWS_SECRET_ACCESS_KEY” with the values for your AWS access key will allow boto3 to interact with AWS using your credentials.
 
 The scripts require 2 arguments

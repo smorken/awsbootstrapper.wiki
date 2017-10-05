@@ -1,6 +1,7 @@
 AWSBootStrapper is a python script for automating EC2 and S3 computation tasks. This script is based on (and requires) the boto3 package.
 
 Links:
+
  [boto3 on pypi ](https://pypi.python.org/pypi/boto3)
 
  [boto3 documentation](https://boto3.readthedocs.io/en/latest/) 

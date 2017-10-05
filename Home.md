@@ -16,4 +16,4 @@ The manifest file describes the instance commands to run and S3 documents
 manifest file documentation
 
 Instance Config file path
-The instance config file contains boto3 configuration for launching instances via the boto3 [create_instances](http://boto3.readthedocs.io/en/latest/reference/services/ec2.html#EC2.ServiceResource.create_instances)command
+The instance config file contains boto3 configuration for launching instances via the boto3 [create_instances](http://boto3.readthedocs.io/en/latest/reference/services/ec2.html#EC2.ServiceResource.create_instances) command

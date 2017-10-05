@@ -11,6 +11,17 @@ When running this script locally it derives AWS permissions from your AWS [acces
 
 In windows setting the environment variables “AWS_ACCESS_KEY_ID” and “AWS_SECRET_ACCESS_KEY” with the values for your AWS access key will allow boto3 to interact with AWS using your credentials.
 
+## Workflow
+### 1. Upload files to S3
+**uploader.py --manifest ./manifest.json --localWorkingDir ./temp**
+The documents for upload referenced in the manifest, and the manifest itself, are uploaded to AWS S3.  The temp directory is used to create temp files for compressing documents.
+
+### 2. Launch
+**launcher.py --manifest ./manifest.json --instanceConfigPath ./instanceConfig.json --localWorkingDir ./temp**
+All instances enumerated in the manifest are created with configuration and start up commands specified in instanceConfig.json, and instance specific commands specified in manifest.json
+
+### 3. Download
+The documents for download referenced in the manifest, are downloaded from AWS S3 to the local paths specified for each document.
 
 ## Manifest file path
 The manifest file describes the instance commands to run and S3 documents.  The path to this file is one of 2 arguments to the scripts in awsbootstrapper. [documentation](https://github.com/smorken/awsbootstrapper/wiki/Manifest-File)

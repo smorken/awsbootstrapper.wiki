@@ -20,7 +20,7 @@ The documents for upload referenced in the manifest, and the manifest itself, ar
 ### 2. Launch
 **launcher.py --manifest ./manifest.json --instanceConfigPath ./instanceConfig.json --localWorkingDir ./temp**
 
-All instances enumerated in the manifest are created with configuration and start up commands specified in instanceConfig.json, and instance specific commands specified in manifest.json
+All instances enumerated in the manifest are created and started. All instances are configured using values in instanceConfig.json, and instance specific commands, such as documents to download, and jobs to run are specified in manifest.json
 
 ### 3. Download
 **downloader.py --manifest ./manifest.json --instanceConfigPath ./instanceConfig.json --localWorkingDir ./temp**

@@ -17,3 +17,38 @@ The InstanceJobs section enumerates the AWS instances to use for the application
 * RequiredS3Data: The names of the documents required for the instance, refers to the S3 section of the manifest file.  Depending on the “Direction” field of the referenced document, the instance will either download the file from S3 or upload it to S3 before the instance shuts down.
 * Commands: contains the list of instance specific sequential commands to issue to the instance via the python subprocess method
 
+# Example
+    {
+        "S3": {
+            "ProjectName": "AWSBootstrapperWindowsExample", 
+            "BucketName": "cat-cfs", 
+            "Documents": [
+                {
+                    "Direction": "LocalToAWS", 
+                    "AWSInstancePath": "C:\\work\\input", 
+                    "Name": "input", 
+                    "LocalPath": ".\\input"
+                }, 
+                {
+                    "Direction": "AWSToLocal", 
+                    "AWSInstancePath": "C:\\work\\output", 
+                    "Name": "output", 
+                    "LocalPath": ".\\output"
+                }
+            ]
+        }, 
+        "InstanceJobs": [
+            {
+                "Id": 1
+                "Commands": [
+                    {
+                        "Args": [ "hello world", c:\\work\\output\\hw.txt ], 
+                        "Command": "c:\\work\\instanceJob.bat"
+                    }
+                ], 
+                "RequiredS3Data": [
+                    "input" 
+                ]
+           }
+        ]
+    }

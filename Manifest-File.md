@@ -21,7 +21,7 @@ The InstanceJobs section enumerates the AWS instances to use for the application
     {
         "S3": {
             "ProjectName": "AWSBootstrapperWindowsExample", 
-            "BucketName": "cat-cfs", 
+            "BucketName": "my_bucket", 
             "Documents": [
                 {
                     "Direction": "LocalToAWS", 

@@ -48,10 +48,9 @@ contains the list of instance specific sequential commands to issue to the insta
 
 # Example
     {
-        "S3": {
-            "ProjectName": "AWSBootstrapperWindowsExample", 
-            "BucketName": "my_bucket", 
-            "Documents": [
+        "ProjectName": "AWSBootstrapperWindowsExample", 
+        "BucketName": "my_bucket", 
+        "Documents": [
                 {
                     "Direction": "LocalToAWS", 
                     "AWSInstancePath": "C:\\work\\input", 
@@ -64,8 +63,7 @@ contains the list of instance specific sequential commands to issue to the insta
                     "Name": "output", 
                     "LocalPath": ".\\output"
                 }
-            ]
-        }, 
+        ],
         "InstanceJobs": [
             {
                 "Id": 1,

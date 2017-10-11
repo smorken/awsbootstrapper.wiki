@@ -4,8 +4,8 @@ The manifest is a json format file that describes the instance commands and S3 d
 Contains project name, bucket name, and list of documents required for the application
 Each document represents either a directory or a file on instances or on a local path.  For storage on S3 each document is stored as a compressed (zipped) file whether it is a single file or a directory containing multiple files.
 fields:
-* Name each document has a unique name, and this name is used as a key in S3 storage
-* Direction
+* Name: each document has a unique name, and this name is used as a key in S3 storage
+* Direction:
 The direction field is one of
    1. LocalToAWS: the AWSBootstrapper uploader.py utility will upload this directory or file to a compressed file on S3 storage.  Instances will automatically download this document to the specified AWSInstancePath on start up. (example: input files)
    1. AWSToLocal: instances will publish this document to S3 at the end of the instance run (example: simulation output) 

@@ -9,25 +9,25 @@ Contains the commands to run for all instances upon start up.
 # Example
     {
       "EC2Config": {
-        "Region": "us-east-1",
+        "Region": "ca-central-1",
         "InstanceConfig": {
-          "ImageId": "ami-c824xxxx",
-          "InstanceType": "c4.large",
+          "ImageId": "ami-xxxxxxxx",
+          "InstanceType": "t2.micro",
           "IamInstanceProfile": {
-            "Name": "rwAccessToS3"
+            "Name": "fullAccessToS3"
           },
-          "KeyName": "my_key",
-          "SecurityGroups": [ "launch-wizard-3" ],
           "InstanceInitiatedShutdownBehavior": "terminate"
         }
       },
       "BootStrapperConfig": {
         "WorkingDirectory": "c:\\work",
         "PythonPath": "c:\\python27\\python.exe",
-        "BootStrapScriptPath": "C:\\AWSBootStrapper\\awsinstancebootstrapper.py",
+        "BootStrapScriptPath": "c:\\work\\AWSBootStrapper\\awsinstancebootstrapper.py",
         "LineBreak": "\n",
         "BootstrapCommands": [
           "<script>",
+          "mkdir c:\\work\\output",
+          "git.exe clone --recursive -v https://github.com/smorken/awsbootstrapper.git c:\\work\\AWSBootStrapper",
           "$BootStrapScript",
           "shutdown /s",
           "</script>"

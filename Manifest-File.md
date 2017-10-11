@@ -11,23 +11,40 @@ The name of the S3 bucket to store files
 # Documents
 Consists of document descriptions with names, local storage path, instance storage path, and direction
 
-## Name 
+**Name**
+
 Each document has a unique name, and this name is used as a key in S3 storage.  If the name contains the '/' this is legal and the key will be nested within S3 as expected
 
-## Direction
+**Direction**
+
 The direction field is one of LocalToAWS, AWSToLocal or Static
-### LocalToAWS
-The AWSBootstrapper uploader.py utility will upload this directory or file to a compressed file on S3 storage.  Instances will automatically download this document to the specified AWSInstancePath on start up. (example: input files)
-### AWSToLocal
-Instances will publish this document to S3 at the end of the instance run (example: simulation output) 
-### Static
-AWSBootstrapper will download this file on instance startup.  The S3 data associated with this document is not modifiable by AWSBootstrapper (example: large datafiles that reside on S3 permanently)
+
+* LocalToAWS The AWSBootstrapper uploader.py utility will upload this directory or file to a compressed file on S3 storage.  Instances will automatically download this document to the specified AWSInstancePath on start up. (example: input files)
+* AWSToLocal Instances will publish this document to S3 at the end of the instance run (example: simulation output) 
+* Static AWSBootstrapper will download this file on instance startup.  The S3 data associated with this document is not modifiable by AWSBootstrapper (example: large datafiles that reside on S3 permanently)
+
+**AWSInstancePath** 
+
+This is the path where the document is stored on an AWS instance
+
+**LocalPath**
+
+This is the path where the document is stored locally
 
 # InstanceJobs
 The InstanceJobs section enumerates the AWS instances to use for the application.  Each entry consists of the following fields:
-* Id: a unique numeric id for the instance
-* RequiredS3Data: The names of the documents required for the instance, refers to the S3 section of the manifest file.  Depending on the “Direction” field of the referenced document, the instance will either download the file from S3 or upload it to S3 before the instance shuts down.
-* Commands: contains the list of instance specific sequential commands to issue to the instance via the python subprocess method
+
+**Id**
+
+Id is a unique numeric id for the instance
+
+**RequiredS3Data**
+
+The names of the documents required for the instance, refers to the S3 section of the manifest file.  Depending on the “Direction” field of the referenced document, the instance will either download the file from S3 or upload it to S3 before the instance shuts down.
+
+**Commands**
+
+contains the list of instance specific sequential commands to issue to the instance via the python subprocess method
 
 # Example
     {

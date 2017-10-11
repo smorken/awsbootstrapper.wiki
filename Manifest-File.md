@@ -11,7 +11,8 @@ The name of the S3 bucket to store files
 # Documents
 Consists of document descriptions with names, local storage path, instance storage path, and direction
 
-## Name each document has a unique name, and this name is used as a key in S3 storage
+## Name 
+Each document has a unique name, and this name is used as a key in S3 storage.  If the name contains the '/' this is legal and the key will be nested within S3 as expected
 
 ## Direction
 The direction field is one of LocalToAWS, AWSToLocal or Static

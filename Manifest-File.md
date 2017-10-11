@@ -21,7 +21,7 @@ The InstanceJobs section enumerates the AWS instances to use for the application
     {
         "S3": {
             "ProjectName": "AWSBootstrapperWindowsExample", 
-            "BucketName": "my_bucket", 
+            "BucketName": "my_bucket_name", 
             "Documents": [
                 {
                     "Direction": "LocalToAWS", 
@@ -39,11 +39,11 @@ The InstanceJobs section enumerates the AWS instances to use for the application
         }, 
         "InstanceJobs": [
             {
-                "Id": 1
+                "Id": 1,
                 "Commands": [
                     {
-                        "Args": [ "hello world", c:\\work\\output\\hw.txt ], 
-                        "Command": "c:\\work\\instanceJob.bat"
+                        "Args": [ "hello world", "c:\\work\\output\\helloworld.txt" ], 
+                        "Command": "c:\\work\\input\\instanceJob.bat"
                     }
                 ], 
                 "RequiredS3Data": [
